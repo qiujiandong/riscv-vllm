@@ -1,0 +1,4 @@
+[submodule "vllm_src"]
+	path = vllm_src
+	url = https://github.com/qiujiandong/vllm.git
+	branch = jdqiu/v0.11.x
