@@ -1,0 +1,8 @@
+archive
+*.tar.xz
+*.tar.gz
+*.tgz
+*.zip
+*.tar
+.omx/
+.codex
