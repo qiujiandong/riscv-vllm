@@ -1,0 +1,11 @@
+services:
+  openeuler-vllm:
+    image: openeuler-vllm-dev:v0.11.x
+    container_name: openeuler-vllm-dev
+    network_mode: "host"
+    tty: true
+    stdin_open: true
+    volumes:
+      - "${HOME}/.cache/huggingface:/root/.cache/huggingface"
+      - "${PWD}/vllm_src:${PWD}/vllm_src"
+    working_dir: ${PWD}/vllm_src

@@ -1,0 +1,10 @@
+services:
+  openeuler-vllm:
+    image: openeuler-vllm-rel:v0.11.x
+    container_name: openeuler-vllm-rel
+    network_mode: "host"
+    tty: true
+    stdin_open: true
+    volumes:
+      - "${HOME}/.cache:/root/.cache"
+    working_dir: /workspace
